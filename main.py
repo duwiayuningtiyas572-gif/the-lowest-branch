@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""The Lowest Branch — one complaint, one mechanism, verdict on the last word."""
+"""The Lowest Branch — one complaint, one mechanism, verdict on the last word.
+
+128 of 200 characters: the tree hid the ring box for 19 nights, Mom found
+it at dawn, and the consequence lands permanently on Dad.
+"""
 
 import os
 from pathlib import Path
