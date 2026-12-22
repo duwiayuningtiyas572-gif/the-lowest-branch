@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/duwiayuningtiyas572-gif/the-lowest-branch/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
 [![reward](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/duwiayuningtiyas572-gif/the-lowest-branch/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
 
-A Christmas tree that was made to hide a ring box in its lowest branch for 19 nights files its Christmas-morning complaint: the box was found at dawn, and the verdict lands on the last word.
+A Christmas tree ordered to hide a ring box in its lowest branch for 19 nights files its Christmas-morning complaint: Mom found the box at dawn, and the verdict lands on the last word.
 
 ## Run it
 
